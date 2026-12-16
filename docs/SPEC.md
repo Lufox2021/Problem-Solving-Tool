@@ -1,6 +1,6 @@
 # Problem-Solving Coach: Specification
 
-*Status: built and on GitHub. Updated November 5, 2026 to match the tool as built.*
+*Status: built and on GitHub. Updated November 5, 2026 to match the tool as built; Overview tab added December 15, 2026.*
 
 - **Repository:** lufox2021/problem-solving-tool (branch `main`)
 - **Live tool:** https://lufox2021.github.io/problem-solving-tool/ (once GitHub Pages is on: Settings → Pages → deploy from `main`, `/ (root)`)
@@ -26,6 +26,20 @@ The tool builds the method into the screen layout. Steps 1–7 are an ungraded w
 - **One page.** The tool is a single self-contained web page (`index.html`) on GitHub Pages. Students open a link and install nothing.
 - **Working rules.** Design is discussed before building. Changes are developed and tested locally, then pushed to GitHub only when the instructor says so.
 - **Unit engine.** The Factor-Label Workbench unit engine is **copied into this page**, not linked, so the tool works on its own. A fix made in one copy has to be repeated in the other.
+
+## 2a. Overview tab (added December 15, 2026)
+
+- **Placement:** tabs are Overview, Solve, Instructor. Solve still opens by default; `#overview` in the link opens the Overview directly.
+- **Content:**
+  1. Why use a method: most points are lost before any arithmetic happens.
+  2. The eight steps, each with why it matters and where it appears in the tool.
+  3. Worked example 1, DENS-001 (graduated cylinder), all eight steps with a drawing: 104.47 g ÷ 91.1 mL = 1.15 g/mL. Points out the unused 137.29 g and the non-additive volume.
+  4. Worked example 2, ROD-001 (steel-rod bundle), all eight steps with a drawing: mass of one rod 24.5 kg; 1850 kg ÷ 24.5 kg = 75.5, about 75–76 rods.
+  5. Common mistakes.
+  6. How this tool works (grading, hints, saving, Export PDF).
+- Both examples use the corrected numbers from the slide appendix.
+- The address-bar update on tab change is wrapped in try/catch, so embedded previews that forbid it no longer stop the page.
+- No links to other tools, by decision.
 
 ## 3. Choosing a problem
 

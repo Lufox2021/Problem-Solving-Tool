@@ -17,6 +17,7 @@ Students open the link in a browser. Nothing to install.
 
 ## What students do
 
+- **Overview tab:** reviews the eight steps (why each matters and where it appears in the tool), works two problems from the slides step by step (DENS-001, the graduated cylinder; ROD-001, the steel-rod bundle), lists common mistakes, and explains how grading works. The Solve tab still opens first.
 - **Choosing a problem:** students pick a problem type from the buttons at the top (Measurement & units, Measurement & density, Percent & composition, Atoms & scale, Moles & molar mass, Solutions, Stoichiometry, Gases, Challenge), or click **All**. **Random problem** opens a random problem of the chosen type.
 - **Step 2:** highlight the problem: blue for what's asked, orange for what's given.
 - **Steps 3, 5, 6, 7:** write in plain English.
